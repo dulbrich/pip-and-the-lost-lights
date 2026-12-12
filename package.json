@@ -1,0 +1,20 @@
+{
+  "name": "pip-and-the-lost-lights",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "5.3.1",
+    "@fontsource-variable/nunito-sans": "5.3.1",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "vite": "7.3.8"
+  }
+}

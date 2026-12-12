@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no"
+    />
+    <meta name="theme-color" content="#092c27" />
+    <title>Pip &amp; the Lost Lights</title>
+    <link rel="icon" href="/pip.svg" type="image/svg+xml" />
+    <link rel="preload" href="/pip.webp" as="image" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main id="app">
+      <canvas id="game" aria-label="Pip’s tabletop adventure" hidden></canvas>
+      <section id="title" aria-label="Main menu">
+        <div class="photograph"></div>
+        <div id="motes" aria-hidden="true"></div>
+        <div class="menu">
+          <h1 aria-label="Pip and the Lost Lights">
+            <span class="name"><span class="sprig"></span>Pip<span class="sprig"></span></span>
+            <span class="subtitle">&amp; the Lost Lights</span>
+          </h1>
+          <div class="divider"><i></i></div>
+          <div class="actions">
+            <button id="play" class="pill primary">
+              <span data-icon="play"></span><span id="playLabel">Play</span>
+            </button>
+            <button id="headset" class="pill"><span data-icon="vr"></span>VR / AR</button>
+          </div>
+        </div>
+        <nav>
+          <button id="chapters"><span data-icon="map"></span>Chapters</button>
+          <b></b>
+          <button id="guide"><span data-icon="book"></span>How to play</button>
+        </nav>
+        <div id="notice" role="status" hidden></div>
+      </section>
+      <div class="tools">
+        <button id="sound" class="circle" aria-label="Mute sound" title="Mute sound">
+          <span data-icon="sound"></span>
+        </button>
+        <button id="full" class="circle" aria-label="Fullscreen" title="Fullscreen">
+          <span data-icon="full"></span>
+        </button>
+        <button id="pause" class="circle" aria-label="Pause" title="Pause (Esc)" hidden>
+          <span data-icon="pause"></span>
+        </button>
+      </div>
+      <section id="hud" hidden>
+        <div id="location">
+          <small id="number"></small>
+          <h2 id="place"></h2>
+          <div id="lights" aria-label="Fireflies collected"></div>
+        </div>
+        <div class="prompt">
+          <span id="hint" role="status"></span><button id="useNow" class="primary" hidden></button>
+        </div>
+        <div id="keys">
+          <span><kbd>WASD</kbd> Move</span><span><kbd>Space</kbd> Jump</span
+          ><span><kbd>E</kbd> Use</span><span><kbd>Drag</kbd> Rotate</span>
+        </div>
+        <div class="touch">
+          <div id="stick" aria-label="Move"><i></i></div>
+          <button id="use" class="circle" aria-label="Use"><span data-icon="bell"></span></button>
+          <button id="jump" class="circle" aria-label="Jump"><span data-icon="up"></span></button>
+        </div>
+      </section>
+      <dialog id="modal" aria-labelledby="heading">
+        <button class="circle" id="close" aria-label="Close">
+          <span data-icon="close"></span>
+        </button>
+        <small id="eyebrow"></small>
+        <h2 id="heading"></h2>
+        <div id="body"></div>
+      </dialog>
+      <noscript>Turn on JavaScript to play Pip &amp; the Lost Lights.</noscript>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
